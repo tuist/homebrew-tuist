@@ -1,8 +1,8 @@
 cask "tuist" do
-    version "0.38.1"
-    sha256 "efd21feb7da43d950ff7a442140b251ac31760a2db7b4345217a510e32b0e942"
+    version "0.38.2"
+    sha256 "d7300addc2beb3a1a9bc67378e60ed686b0039a722e095864fd3a70efe898821"
 
-    url "https://github.com/tuist/tuist/releases/download/app@0.38.1/Tuist.dmg"
+    url "https://github.com/tuist/tuist/releases/download/app@0.38.2/Tuist.dmg"
     name "Tuist"
     desc "Tuist macOS app"
     homepage "https://github.com/tuist/tuist"
