@@ -1,8 +1,8 @@
 class TuistenvAT3280 < Formula
     desc "Managing Tuist versions"
     homepage "https://tuist.io"
-    url "https://github.com/tuist/tuist/archive/refs/tags/3.28.0.tar.gz"
-    sha256 "e480d563c983b6f2aef89cf6635f7212cc24a0be4fd72302a7e8fcb437513bd1"
+    url "https://github.com/tuist/tuist/archive/refs/tags/4.220.3.tar.gz"
+    sha256 "b0a363e1909023f9f5b4b33cf9cf62035c19ffd11bd6c09d03a08df03bbc0d62"
     license "MIT"
     head "https://github.com/tuist/tuist.git", branch: "main"
   

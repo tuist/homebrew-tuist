@@ -1,8 +1,8 @@
 class TuistAT41092 < Formula
   desc "Create, maintain, and interact with Xcode projects at scale"
   homepage "https://tuist.io"
-  url "https://github.com/tuist/tuist/releases/download/4.109.2/tuist.zip"
-  sha256 "187d0e9ae5db99d5dc9fecb64784e748a46244037247ad53c4c0d16f8bd459a8"
+  url "https://github.com/tuist/tuist/archive/refs/tags/4.220.3.tar.gz"
+  sha256 "b0a363e1909023f9f5b4b33cf9cf62035c19ffd11bd6c09d03a08df03bbc0d62"
   license "MIT"
   head "https://github.com/tuist/tuist.git", branch: "main"
 
